@@ -1,0 +1,137 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 3546 >> stream
+BT
+/F2 20 Tf
+1 0 0 1 48 755 Tm
+(TANYA SINGH) Tj
+/F1 11 Tf
+1 0 0 1 48 731 Tm
+(DevOps, Cloud Engineering & Site Reliability Engineering) Tj
+/F1 9 Tf
+1 0 0 1 48 712 Tm
+(Email: tanyaeco13@gmail.com  |  GitHub: github.com/TanyaSingh10  |  LinkedIn: linkedin.com/in/tanya-singh-6539b524b) Tj
+/F2 11 Tf
+1 0 0 1 48 685 Tm
+(SUMMARY) Tj
+/F1 9.5 Tf
+1 0 0 1 48 666 Tm
+(Computer Science graduate focused on DevOps, cloud infrastructure, automation, and building reliable systems.) Tj
+/F2 11 Tf
+1 0 0 1 48 640.5 Tm
+(EXPERIENCE) Tj
+/F2 10 Tf
+1 0 0 1 48 621.5 Tm
+(Associate Consultant - Fintech Engineer | Intellect Design Arena Ltd. \(May 2026 - July 2026\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 605.5 Tm
+(- Contributed to enterprise fintech application development and support.) Tj
+/F1 9.5 Tf
+1 0 0 1 48 591.0 Tm
+(- Worked with SQL, debugging, software testing, and development practices.) Tj
+/F2 10 Tf
+1 0 0 1 48 569.5 Tm
+(Internship Trainee | Gokboru Tech \(June 2024 - July 2024\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 553.5 Tm
+(- Gained hands-on experience with AWS fundamentals and cloud infrastructure.) Tj
+/F1 9.5 Tf
+1 0 0 1 48 539.0 Tm
+(- Developed practical skills in system setup, troubleshooting, and cloud operations.) Tj
+/F2 11 Tf
+1 0 0 1 48 513.5 Tm
+(SELECTED PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 48 494.5 Tm
+(01. End-to-End DevOps Automation with Ansible and Nginx \(Ansible, Nginx, Linux, GitHub\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 478.5 Tm
+(- Automated Nginx server provisioning using Ansible playbooks, roles, and inventory management) Tj
+/F1 9.5 Tf
+1 0 0 1 48 464.0 Tm
+(  to create consistent and repeatable deployment environments.) Tj
+/F2 10 Tf
+1 0 0 1 48 444.5 Tm
+(02. Governing EC2 Instances Using CloudWatch and Lambda \(AWS EC2, CloudWatch, Lambda, IAM, Python, Boto3\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 428.5 Tm
+(- Implemented CloudWatch monitoring and automated EC2 instance resizing using Lambda functions.) Tj
+/F2 10 Tf
+1 0 0 1 48 409.0 Tm
+(03. Finance Dashboard Backend API \(FastAPI, SQLAlchemy, SQLite, GitHub\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 393.0 Tm
+(- Developed secure backend APIs with JWT authentication, role-based access control,) Tj
+/F1 9.5 Tf
+1 0 0 1 48 378.5 Tm
+(  financial record management, filtering, and dashboard insights.) Tj
+/F2 11 Tf
+1 0 0 1 48 353.0 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 334.0 Tm
+(Cloud: AWS, Microsoft Azure) Tj
+/F1 9.5 Tf
+1 0 0 1 48 318.5 Tm
+(DevOps & Infrastructure: Docker, Kubernetes, Ansible, Puppet, Git, Linux, Nginx) Tj
+/F1 9.5 Tf
+1 0 0 1 48 303.0 Tm
+(Monitoring & Observability: Prometheus, Grafana, Nagios) Tj
+/F1 9.5 Tf
+1 0 0 1 48 287.5 Tm
+(Programming: Python, SQL, JavaScript, C++) Tj
+/F1 9.5 Tf
+1 0 0 1 48 272.0 Tm
+(Development: FastAPI, Django, React.js, HTML, CSS) Tj
+/F2 11 Tf
+1 0 0 1 48 246.5 Tm
+(EDUCATION) Tj
+/F1 9.5 Tf
+1 0 0 1 48 227.5 Tm
+(Bachelor of Technology in Computer Science and Engineering - Lovely Professional University \(Aug 2022 - May 2026\)) Tj
+/F2 11 Tf
+1 0 0 1 48 204.0 Tm
+(CERTIFICATIONS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 185.0 Tm
+(- Microsoft Certified: Azure Administrator Associate) Tj
+/F1 9.5 Tf
+1 0 0 1 48 170.5 Tm
+(- SAP Certified - Data Analyst - SAP Analytics Cloud) Tj
+/F1 9.5 Tf
+1 0 0 1 48 156.0 Tm
+(- Social Networks by NPTEL) Tj
+/F2 11 Tf
+1 0 0 1 48 132.5 Tm
+(COURSES) Tj
+/F1 9.5 Tf
+1 0 0 1 48 113.5 Tm
+(- Certified Kubernetes Administrator course by Coursera) Tj
+/F1 9.5 Tf
+1 0 0 1 48 99.0 Tm
+(- IBM DevOps and Software Engineering) Tj
+/F1 9.5 Tf
+1 0 0 1 48 84.5 Tm
+(- Understanding Cloud Fundamentals) Tj
+/F1 9.5 Tf
+1 0 0 1 48 70.0 Tm
+(- Communication Strategies for a Virtual Age) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003849 00000 n 
+0000003919 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+3994
+%%EOF
