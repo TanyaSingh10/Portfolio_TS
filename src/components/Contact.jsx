@@ -28,7 +28,7 @@ export default function Contact() {
             <span className="inline-block w-2.5 h-2.5 bg-[#FF5733]" aria-hidden="true" />
             <span>06 / CONTACT</span>
           </div>
-          <span>DIRECT CHANNELS - NO PHONE LISTED</span>
+          <span>CURIOUS ABOUT WHAT'S NEXT</span>
         </div>
 
         <RevealBlock>
